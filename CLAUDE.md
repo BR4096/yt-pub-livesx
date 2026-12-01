@@ -24,3 +24,10 @@ Reason: caused an outage on lives4 previously.
 
 ### Version
 Update the version (vMAJOR.FEATURES.BUGS) in `dashboard/index.html` with every functional change.
+
+## Viewer-facing copy: ai-slop-removal with BR's rules
+
+Before writing or editing copy a viewer reads or hears (scripts, titles, descriptions, posts, emails),
+read `../claude-config/tools/asr/house-rules.md`. After drafting, run
+`../claude-config/tools/asr/asr <file> --platform script|youtube|linkedin|email`. Use this command instead
+of the skill's own `slop_scan.py` step, which skips BR's rules. Say which hits you kept and why.
