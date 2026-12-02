@@ -27,7 +27,8 @@ Update the version (vMAJOR.FEATURES.BUGS) in `dashboard/index.html` with every f
 
 ## Viewer-facing copy: ai-slop-removal with BR's rules
 
-Before writing or editing copy a viewer reads or hears (scripts, titles, descriptions, posts, emails),
-read `../claude-config/tools/asr/house-rules.md`. After drafting, run
+Before writing, editing, patching or de-slopping copy a viewer reads or hears (scripts, titles, descriptions, posts,
+emails, articles), wherever the file sits, read `../claude-config/tools/asr/house-rules.md`. After drafting, run
 `../claude-config/tools/asr/asr <file> --platform script|youtube|linkedin|email`. Use this command instead
-of the skill's own `slop_scan.py` step, which skips BR's rules. Say which hits you kept and why.
+of the skill's own `slop_scan.py` step, which skips BR's rules, even when the ai-slop-removal skill triggers.
+Say which hits you kept and why.
